@@ -62,7 +62,8 @@ What are you searching for? (comma-separated): invoice, contract 2024, safety re
 3. Normalizes both the extracted text and the file name (lowercase, no spaces) to reduce false negatives caused by formatting differences.
 4. Checks whether each search term appears in the normalized text or file name.
 5. Prints a summary grouped by search term.
-<img width="1211" height="164" alt="image" src="https://github.com/user-attachments/assets/d7e9c900-3417-4959-b502-41bcce69af89" />
+<img width="1217" height="164" alt="image" src="https://github.com/user-attachments/assets/2cfdf620-86f3-45bd-8a71-c2e0b15f2605" />
+
 
 ## Known limitations
 
